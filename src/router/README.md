@@ -1,0 +1,3 @@
+# router
+
+Vue Router configurations.
