@@ -1,0 +1,9 @@
+/* fonts.css */
+
+@font-face {
+    font-family: "Oxanium";
+    src: url("../assets/fonts/Oxanium.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 200 800;
+    font-display: swap;
+}
