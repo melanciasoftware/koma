@@ -1,0 +1,95 @@
+/* reset.css */
+
+/*
+ * Predictable sizing everywhere.
+ */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/*
+ * No default spacing.
+ */
+* {
+    margin: 0;
+}
+
+/*
+ * Improved text rendering
+ * and no mobile text inflation.
+ */
+html {
+    text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+}
+
+/*
+ * Percentage-based heights are available
+ * accross the app.
+ */
+html,
+body,
+#app {
+    min-height: 100%;
+}
+
+/*
+ * No inline baseline gap for media.
+ */ 
+img,
+picture,
+svg,
+canvas,
+video {
+    display: block;
+    max-inline-size: 100%;
+}
+
+/*
+ * Form controls inherit the typography.
+ */
+button,
+input,
+select,
+textarea {
+    color: inherit;
+    font: inherit;
+}
+
+/*
+ * Textareas resize vertically by default.
+ */
+textarea {
+    resize: vertical;
+}
+
+/*
+ * Avoid overflowing text.
+ */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+span {
+    overflow-wrap: break-word;
+}
+
+/*
+ * Consistency in table spacing.
+ */
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/*
+ * Makes sure hidden elements are not visible.
+ */
+[hidden] {
+    display: none !important;
+}

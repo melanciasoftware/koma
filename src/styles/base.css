@@ -1,0 +1,19 @@
+/* base.css */
+
+html {
+    background-color: var(--color-bg-canvas);
+}
+
+body {
+    min-block-size: 100vh;
+    color: var(--color-text-primary);
+    background-color: var(--color-bg-canvas);
+    font-family: var(--font-family);
+    font-size: var(--font-size-md);
+    line-height: var(--line-height-md);
+}
+
+:focus-visible {
+    outline: var(--border-width-md) solid var(--color-focus-ring);
+    outline-offset: var(--space-md);
+}

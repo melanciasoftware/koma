@@ -3,14 +3,16 @@ import DashboardPage from "./features/dashboard/DashboardPage.vue";
 </script>
 
 <template>
-  <main class="container">
+  <main class="app-shell">
     <DashboardPage />
   </main>
 </template>
 
 <style scoped lang="css">
-  .container {
-    padding: 2rem;
-    text-align: center;
+  .app-shell {
+    display: grid;
+    min-block-size: 100vh;
+    place-items: center;
+    padding: var(--space-xl);
   }
 </style>
